@@ -1,0 +1,15 @@
+com\ssafy\ssafit\member\model\dto\Member.class
+com\ssafy\ssafit\member\model\service\MemberServiceImpl.class
+com\ssafy\ssafit\review\model\repository\ReviewRepository.class
+com\ssafy\ssafit\member\model\service\MemberService.class
+com\ssafy\ssafit\review\model\repository\ReviewRepositoryImpl.class
+com\ssafy\ssafit\review\model\service\ReviewServiceImpl.class
+com\ssafy\ssafit\review\model\dto\Review.class
+com\ssafy\ssafit\review\model\service\ReviewService.class
+com\ssafy\ssafit\member\model\repository\MemberRepositoryImpl.class
+com\ssafy\ssafit\video\model\service\VideoService.class
+com\ssafy\ssafit\video\model\repository\VideoRepositoryImpl.class
+com\ssafy\ssafit\member\model\repository\MemberRepository.class
+com\ssafy\ssafit\video\model\dto\Video.class
+com\ssafy\ssafit\video\model\service\VideoServiceImpl.class
+com\ssafy\ssafit\video\model\repository\VideoRepository.class
